@@ -1,0 +1,65 @@
+packages/web-ui/src/api/contract.ts
+  s_b682ac1d2e9a64::t_feab6c210d5d25 178
+packages/web-ui/src/components/modals/NewConnectionModal.tsx
+  s_b682ac1d2e9a64::t_b27dd8be7df60f 7,38-39,160,350,2357,2620-2623,3598-3603,3608,3643-3685
+packages/web-ui/src/contexts/DatabaseContext.ts
+  s_b682ac1d2e9a64::t_6a0976586e6029 60
+packages/web-ui/src/i18n/locales/de.json
+  s_b682ac1d2e9a64::t_586e3e41254518 1482-1485
+packages/web-ui/src/i18n/locales/en.json
+  s_b682ac1d2e9a64::t_235a7c7f28ad76 1553-1556
+packages/web-ui/src/i18n/locales/es.json
+  s_b682ac1d2e9a64::t_c64b3f4f0da3ce 1513-1516
+packages/web-ui/src/i18n/locales/fr.json
+  s_b682ac1d2e9a64::t_8192b5e7c0681e 1520-1523
+packages/web-ui/src/i18n/locales/it.json
+  s_b682ac1d2e9a64::t_214b46bdacf3ab 1549-1552
+packages/web-ui/src/i18n/locales/ja.json
+  s_b682ac1d2e9a64::t_25195ca36ca0cb 1497-1500
+packages/web-ui/src/i18n/locales/ko.json
+  s_b682ac1d2e9a64::t_9d68663726e379 1447-1450
+packages/web-ui/src/i18n/locales/pt-BR.json
+  s_b682ac1d2e9a64::t_d87801e5bf9523 1549-1552
+packages/web-ui/src/i18n/locales/ru.json
+  s_b682ac1d2e9a64::t_6af7f76343eebb 1484-1487
+packages/web-ui/src/i18n/locales/tl.json
+  s_b682ac1d2e9a64::t_48e4a4449e4b66 1513-1516
+packages/web-ui/src/i18n/locales/vi.json
+  s_b682ac1d2e9a64::t_bdaf7dfadd6957 1536-1539
+packages/web-ui/src/i18n/locales/zh-TW.json
+  s_b682ac1d2e9a64::t_d0c3ef103f3da1 1542-1545
+packages/web-ui/src/i18n/locales/zh.json
+  s_b682ac1d2e9a64::t_50d4be5af08cf0 1455-1458
+src-tauri/src/application/connection_files.rs
+  s_b682ac1d2e9a64::t_e8a4ccb586caf2 332-334,659-660,662-664,670,672-674
+src-tauri/src/application/connections.rs
+  s_b682ac1d2e9a64::t_1ac6af62252562 28,1286,1458-1461,1606-1610
+src-tauri/src/application/plugin_accounts.rs
+  s_b682ac1d2e9a64::t_ad8abf1988f952 204
+src-tauri/src/mcp/mod.rs
+  s_b682ac1d2e9a64::t_4ce1f43d1a555a 1397-1398,1402
+src-tauri/src/models.rs
+  s_b682ac1d2e9a64::t_04fdc30dc5575d 226-228,404,410-415
+src-tauri/src/plugins/driver.rs
+  s_b682ac1d2e9a64::t_6a24a70b61aeca 2846
+src-tauri/src/transport/web/rpc_connection_policy.rs
+  s_b682ac1d2e9a64::t_02d04f5cd5548d 24-26,149-150,163-168,186,188-191,196,199-205,244
+src-tauri/src/transport/web/rpc_tests.rs
+  s_b682ac1d2e9a64::t_19f21cfc7102e2 3124,3126,3129,3186-3213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8b94eebd55a030b23ac25ccf29f585907c3c9e39",
+  "prompts": {},
+  "sessions": {
+    "s_b682ac1d2e9a64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2547e-1613-7122-9aea-7ab15d1974b7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    }
+  }
+}
