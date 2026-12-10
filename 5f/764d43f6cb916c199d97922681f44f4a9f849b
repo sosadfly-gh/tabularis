@@ -1,0 +1,24 @@
+packages/web-ui/src/components/modals/NewConnectionModal.tsx
+  s_9aef3a141cd3c7::t_622051f0ac34f2 3656,3659,3666
+src-tauri/src/mcp/read_only_tests.rs
+  s_9aef3a141cd3c7::t_622051f0ac34f2 265,271-272,274-275,280-292,663,684
+  s_9aef3a141cd3c7::t_f8eab4d4e133d0 266-270,273
+src-tauri/src/mcp/mod.rs
+  s_9aef3a141cd3c7::t_14a6da4a73efbc 1219-1235,1239-1242,1416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5f764d43f6cb916c199d97922681f44f4a9f849b",
+  "prompts": {},
+  "sessions": {
+    "s_9aef3a141cd3c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f49-de2c-7fb2-9bd1-3beb188d307b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    }
+  }
+}
