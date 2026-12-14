@@ -1,0 +1,21 @@
+packages/web-ui/src/i18n/locales/id.json
+  s_76a86183e6168d::t_bea33eceb8773f 1609-1612
+packages/web-ui/src/i18n/locales/ar.json
+  s_76a86183e6168d::t_bea33eceb8773f 1643-1646
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c3f6de8bf8811315f95a1e0002eccf08d5544d9b",
+  "prompts": {},
+  "sessions": {
+    "s_76a86183e6168d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273ea-13d7-7972-b2d1-c7cd8c3e0153",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    }
+  }
+}
