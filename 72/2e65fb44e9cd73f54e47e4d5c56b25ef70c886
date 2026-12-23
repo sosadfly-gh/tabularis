@@ -1,0 +1,23 @@
+packages/web-ui/tests/pages/EditorToolbarQuery.test.tsx
+  s_bea45f0e8b87db::t_1bb947689ea94d 2072
+packages/web-ui/src/pages/Editor.tsx
+  s_bea45f0e8b87db::t_2635eb7055faa2 934-945,7358-7360
+packages/web-ui/tests/pages/EditorTabTitle.test.tsx
+  s_bea45f0e8b87db::t_24942737ce2c0a 25-26,45,47,172-173,211-244,271,275
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "722e65fb44e9cd73f54e47e4d5c56b25ef70c886",
+  "prompts": {},
+  "sessions": {
+    "s_bea45f0e8b87db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1f4-7c12-7b43-91b7-d07c7fb8cdeb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    }
+  }
+}
