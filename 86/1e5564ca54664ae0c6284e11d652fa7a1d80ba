@@ -1,0 +1,31 @@
+packages/web-ui/src/pages/Editor.tsx
+  s_33f763aa42656e::t_693bbc69c9ceea 480
+  s_33f763aa42656e::t_c121754fdf8b11 939-940,942-944
+packages/web-ui/tests/pages/EditorTabTitle.test.tsx
+  s_33f763aa42656e::t_43183566be1ff5 25,45,174,235-254
+  s_bea45f0e8b87db::t_c421a335d5acd4 255-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "861e5564ca54664ae0c6284e11d652fa7a1d80ba",
+  "prompts": {},
+  "sessions": {
+    "s_33f763aa42656e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a271-1f16-7640-86dc-1c47f7c1f2cb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    },
+    "s_bea45f0e8b87db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1f4-7c12-7b43-91b7-d07c7fb8cdeb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    }
+  }
+}
