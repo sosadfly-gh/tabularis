@@ -1,0 +1,21 @@
+packages/web-ui/tests/pages/EditorVerticalTabs.test.tsx
+  s_bea45f0e8b87db::t_4853d8373c4e98 167
+packages/web-ui/tests/pages/EditorTabMove.test.tsx
+  s_bea45f0e8b87db::t_4853d8373c4e98 169-170,172,243,247,255,258,272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "05df0a312c9f0ff1214d5817229647cd9768a47a",
+  "prompts": {},
+  "sessions": {
+    "s_bea45f0e8b87db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1f4-7c12-7b43-91b7-d07c7fb8cdeb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    }
+  }
+}
