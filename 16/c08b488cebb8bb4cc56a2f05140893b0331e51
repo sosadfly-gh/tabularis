@@ -1,0 +1,23 @@
+packages/web-ui/tests/components/ui/SqlEditorWrapper.test.tsx
+  s_7099d1865698ab::t_8f5961628f9d6e 191
+  s_7099d1865698ab::t_e9b352613a7b7c 2032,2258,2374
+  s_7099d1865698ab::t_3bfcf8aa9a57a9 192,198,222,225-253,1472,1552,1785
+packages/web-ui/src/components/ui/SqlEditorWrapper.tsx
+  s_7099d1865698ab::t_9a9394294e06b5 756-772
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "16c08b488cebb8bb4cc56a2f05140893b0331e51",
+  "prompts": {},
+  "sessions": {
+    "s_7099d1865698ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1be-1b09-7be1-b168-a9da70dc2dbf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Sosadfly <childrenbodyemail@qq.com>"
+    }
+  }
+}
